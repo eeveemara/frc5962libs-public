@@ -1,7 +1,7 @@
 # frc5962libs
 
-Swerve, vision and auto code for FRC robots, written in Java for WPILib 2027.
+We're putting our robot's swerve, vision and auto code here so other teams can use it. It's written in Java for WPILib 2027.
 
-We want to test it on a real robot first, so there's nothing to install yet. The code goes here when it's ready.
+There's nothing to install yet. We're still testing it on our robot, and we'll put the code here when that's done.
 
 It'll have the [MIT license](LICENSE), so you can use it and change it.
